@@ -1,0 +1,30 @@
+{
+  "telegram_bot_token": "YOUR_TELEGRAM_BOT_TOKEN_HERE",
+  "telegram_chat_id": "YOUR_TELEGRAM_CHAT_ID_HERE",
+  "discord_webhook_url": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+  "smtp_server": "smtp.company.com",
+  "smtp_port": 587,
+  "smtp_username": "admin@company.com",
+  "smtp_password": "your_smtp_password",
+  "email_sender": "admin@company.com",
+  "email_recipient": "admin@company.com",
+  "api_url": "https://yourserver.com/api/register",
+  "api_headers": {
+    "Authorization": "Bearer your_api_token"
+  },
+  "anydesk_settings": {
+    "alias": "%COMPUTERNAME%",
+    "udp_port": 7070,
+    "ad_port": 7070,
+    "security_level": "standard",
+    "auto_connect": false,
+    "unattended_access": true
+  },
+  "ssh_settings": {
+    "port": 22,
+    "permit_root_login": false,
+    "password_authentication": false,
+    "pubkey_authentication": true,
+    "allow_users": ["administrator"]
+  }
+}
